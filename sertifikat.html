@@ -1,0 +1,1711 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b3a">
+  <meta name="description" content="Pencarian dan unduhan sertifikat PORSENI Pelajar SD/SMP Kabupaten Melawi 2026.">
+  <title>Sertifikat | PORSENI Pelajar Melawi 2026</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #071b3a;
+      --navy-2: #0c2c59;
+      --blue: #1769aa;
+      --blue-light: #eaf4ff;
+      --gold: #e8b64b;
+      --gold-light: #fff5d9;
+      --ink: #172b46;
+      --muted: #718096;
+      --line: #e5ebf2;
+      --surface: #ffffff;
+      --background: #f4f7fb;
+      --success: #16845b;
+      --danger: #c03945;
+      --shadow: 0 14px 40px rgba(10, 35, 70, .09);
+      --radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--background);
+      font-family: "DM Sans", sans-serif;
+    }
+
+    button, input, select {
+      font: inherit;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .topbar {
+      position: relative;
+      overflow: hidden;
+      color: #fff;
+      background:
+        radial-gradient(circle at 85% 10%, rgba(65, 151, 225, .25), transparent 28%),
+        radial-gradient(circle at 10% 100%, rgba(232, 182, 75, .12), transparent 32%),
+        linear-gradient(120deg, #06152f 0%, #0b2b56 55%, #124b7c 100%);
+    }
+
+    .topbar::before,
+    .topbar::after {
+      position: absolute;
+      content: "";
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .topbar::before {
+      width: 390px;
+      height: 390px;
+      right: -120px;
+      top: -230px;
+    }
+
+    .topbar::after {
+      width: 270px;
+      height: 270px;
+      right: -60px;
+      top: -170px;
+    }
+
+    .nav {
+      position: relative;
+      z-index: 2;
+      width: min(1160px, calc(100% - 40px));
+      min-height: 62px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border-bottom: 1px solid rgba(255,255,255,.13);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #fff;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-weight: 800;
+      letter-spacing: .2px;
+    }
+
+    .brand-logo {
+      display: block;
+      width: 43px;
+      height: 43px;
+      object-fit: contain;
+      flex: 0 0 43px;
+      filter: drop-shadow(0 3px 8px rgba(0,0,0,.22));
+    }
+
+    .brand small {
+      display: block;
+      margin-top: 3px;
+      color: #c3d4e9;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+    }
+
+    .nav-link {
+      color: #e8f1fb;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 15px;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 30px;
+      transition: .2s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--navy);
+      background: #fff;
+    }
+
+    .hero {
+      position: relative;
+      z-index: 1;
+      width: min(1160px, calc(100% - 40px));
+      margin: auto;
+      padding: 29px 0 43px;
+      text-align: center;
+    }
+
+    .hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      color: #ffe4a2;
+      background: rgba(232,182,75,.12);
+      border: 1px solid rgba(232,182,75,.3);
+      border-radius: 30px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      margin: 11px 0 8px;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(27px, 4vw, 36px);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      max-width: 760px;
+      margin: 0 auto;
+      color: #c7d8eb;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .hero .hero-intro {
+      margin-bottom: 5px;
+      color: #f4d99e;
+      font-weight: 700;
+    }
+
+    .hero-line {
+      width: 48px;
+      height: 3px;
+      margin: 14px auto 0;
+      border-radius: 5px;
+      background: linear-gradient(90deg, #e8b64b, #fff0bd);
+    }
+
+    .main {
+      position: relative;
+      width: min(1160px, calc(100% - 40px));
+      margin: -30px auto 70px;
+      z-index: 3;
+    }
+
+
+    /* =========================================
+       PENDAFTARAN SERTIFIKAT
+       ========================================= */
+
+    .registration-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(190px, .65fr);
+      gap: 22px;
+      padding: 23px 27px;
+      margin-bottom: 22px;
+      overflow: hidden;
+      color: #fff;
+      background:
+        radial-gradient(circle at 90% 10%, rgba(67,147,211,.23), transparent 30%),
+        linear-gradient(120deg, #071b3a 0%, #0c3260 65%, #145181 100%);
+      border: 1px solid rgba(232,182,75,.28);
+      border-radius: 18px;
+      box-shadow: 0 12px 30px rgba(7,27,58,.12);
+    }
+
+    .registration-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .registration-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 9px;
+      color: #f3d28c;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+    }
+
+    .registration-content h2 {
+      margin: 0 0 9px;
+      color: #fff;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .registration-content p {
+      max-width: 700px;
+      margin: 0 0 8px;
+      color: #d2dfed;
+      font-size: 11px;
+      line-height: 1.75;
+    }
+
+    .registration-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      max-width: 700px;
+      padding: 9px 11px;
+      margin: 12px 0;
+      color: #f8e8bd;
+      background: rgba(232,182,75,.10);
+      border: 1px solid rgba(232,182,75,.22);
+      border-radius: 9px;
+      font-size: 10px;
+      line-height: 1.6;
+    }
+
+    .registration-note strong {
+      color: #f3ca6e;
+      white-space: nowrap;
+    }
+
+    .registration-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 40px;
+      padding: 0 16px;
+      color: #172b46;
+      background: linear-gradient(110deg, #f9df9e, #e8b64b);
+      border: 1px solid #f9df9e;
+      border-radius: 10px;
+      font-size: 11px;
+      font-weight: 800;
+      box-shadow: 0 6px 15px rgba(0,0,0,.13);
+      transition: .2s ease;
+    }
+
+    .registration-button:hover {
+      transform: translateY(-2px);
+      background: #ffe8ad;
+    }
+
+    .registration-side {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 170px;
+      padding: 17px;
+      text-align: center;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 14px;
+    }
+
+    .registration-icon {
+      display: grid;
+      place-items: center;
+      width: 53px;
+      height: 53px;
+      margin-bottom: 10px;
+      color: #f4d48e;
+      background: rgba(232,182,75,.13);
+      border: 1px solid rgba(232,182,75,.35);
+      border-radius: 16px;
+      font-size: 25px;
+    }
+
+    .registration-side strong {
+      color: #fff;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 14px;
+      letter-spacing: 1.5px;
+    }
+
+    .registration-side > span {
+      margin-top: 5px;
+      color: #f2d18a;
+      font-size: 8px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+    }
+
+    .registration-gold-line {
+      width: 38px;
+      height: 3px;
+      margin: 11px 0;
+      background: var(--gold);
+      border-radius: 5px;
+    }
+
+    .registration-side small {
+      max-width: 180px;
+      color: #c4d5e8;
+      font-size: 9px;
+      line-height: 1.5;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .stat-card {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      min-height: 105px;
+      padding: 20px 22px;
+      background: var(--surface);
+      border: 1px solid rgba(225,233,243,.9);
+      border-radius: 17px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-icon {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 15px;
+      font-size: 21px;
+    }
+
+    .stat-icon.blue {
+      color: #1769aa;
+      background: #eaf4ff;
+    }
+
+    .stat-icon.gold {
+      color: #a87512;
+      background: #fff5d9;
+    }
+
+    .stat-icon.green {
+      color: #16845b;
+      background: #e7f7ef;
+    }
+
+    .stat-info span {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .stat-info strong {
+      color: var(--navy);
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 25px;
+      font-weight: 800;
+    }
+
+    .panel {
+      padding: 26px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 6px;
+      color: var(--navy);
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .refresh-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 0 14px;
+      color: var(--blue);
+      background: var(--blue-light);
+      border: 1px solid #d8eaff;
+      border-radius: 11px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 800;
+      transition: .2s;
+    }
+
+    .refresh-btn:hover {
+      background: #dceeff;
+      transform: translateY(-1px);
+    }
+
+    .refresh-btn:disabled {
+      opacity: .6;
+      cursor: wait;
+      transform: none;
+    }
+
+    .filters {
+      display: grid;
+      grid-template-columns: minmax(220px, 1.6fr) 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .field {
+      position: relative;
+    }
+
+    .field label {
+      display: block;
+      margin: 0 0 8px 2px;
+      color: #52647a;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      height: 48px;
+      padding: 0 14px;
+      color: var(--ink);
+      outline: none;
+      background: #fbfcfe;
+      border: 1px solid #dfe7f0;
+      border-radius: 11px;
+      font-size: 13px;
+      transition: .2s;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      border-color: #5b9bd3;
+      box-shadow: 0 0 0 3px rgba(23,105,170,.1);
+      background: #fff;
+    }
+
+    .field input {
+      padding-left: 42px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      color: #8192a7;
+      font-size: 16px;
+      pointer-events: none;
+    }
+
+    .result-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 15px;
+      margin-bottom: 17px;
+      color: #53677f;
+      background: #f6f9fd;
+      border: 1px solid #eaf0f6;
+      border-radius: 11px;
+      font-size: 12px;
+    }
+
+    .result-bar strong {
+      color: var(--navy);
+    }
+
+    .result-note {
+      color: #8493a6;
+      text-align: right;
+    }
+
+    .certificate-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+    }
+
+    .certificate-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      padding: 20px;
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, #fff 0%, #fbfdff 72%, #f1f7ff 100%);
+      border: 1px solid #e2eaf3;
+      border-radius: 16px;
+      transition: .22s ease;
+    }
+
+    .certificate-card::before {
+      position: absolute;
+      content: "";
+      width: 4px;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      background: linear-gradient(180deg, var(--gold), #1769aa);
+    }
+
+    .certificate-card:hover {
+      transform: translateY(-3px);
+      border-color: #c6d9ed;
+      box-shadow: 0 12px 28px rgba(10,35,70,.08);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 17px;
+    }
+
+    .certificate-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      color: #94660d;
+      background: var(--gold-light);
+      border: 1px solid #f5e5b8;
+      border-radius: 30px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .5px;
+    }
+
+    .certificate-number {
+      color: #9aa8b8;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .person-name {
+      margin: 0 0 6px;
+      color: var(--navy);
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 17px;
+      font-weight: 800;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+    }
+
+    .person-role {
+      margin: 0 0 17px;
+      color: #718096;
+      font-size: 12px;
+    }
+
+    .card-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 13px 0;
+      margin-top: auto;
+      border-top: 1px dashed #dce5ef;
+      border-bottom: 1px dashed #dce5ef;
+    }
+
+    .meta-item span {
+      display: block;
+      margin-bottom: 5px;
+      color: #93a0b0;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+    }
+
+    .meta-item strong {
+      display: block;
+      color: #40556d;
+      font-size: 11px;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-top: 15px;
+    }
+
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 41px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      font-size: 11px;
+      font-weight: 800;
+      transition: .2s;
+    }
+
+    .action-view {
+      color: #fff;
+      background: linear-gradient(110deg, #0b3768, #1769aa);
+      box-shadow: 0 5px 12px rgba(23,105,170,.16);
+    }
+
+    .action-view:hover {
+      background: linear-gradient(110deg, #082b53, #0e5895);
+      transform: translateY(-1px);
+    }
+
+    .action-download {
+      color: #79520b;
+      background: linear-gradient(110deg, #fff5d9, #ffedbd);
+      border: 1px solid #f1dfae;
+    }
+
+    .action-download:hover {
+      background: #ffe9aa;
+      transform: translateY(-1px);
+    }
+
+    .state-box {
+      grid-column: 1 / -1;
+      padding: 45px 20px;
+      text-align: center;
+      background: #fafcff;
+      border: 1px dashed #dce6f0;
+      border-radius: 15px;
+    }
+
+    .state-icon {
+      margin-bottom: 12px;
+      font-size: 30px;
+    }
+
+    .state-box h3 {
+      margin: 0 0 7px;
+      color: var(--navy);
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 16px;
+    }
+
+    .state-box p {
+      max-width: 430px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.7;
+    }
+
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 25px;
+    }
+
+    .page-btn {
+      min-width: 38px;
+      height: 38px;
+      padding: 0 11px;
+      color: #52647a;
+      background: #fff;
+      border: 1px solid #dfe7f0;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 800;
+      transition: .2s;
+    }
+
+    .page-btn:hover:not(:disabled) {
+      color: var(--blue);
+      border-color: #9bc4e8;
+      background: #f3f9ff;
+    }
+
+    .page-btn.active {
+      color: #fff;
+      background: var(--navy-2);
+      border-color: var(--navy-2);
+    }
+
+    .page-btn:disabled {
+      opacity: .4;
+      cursor: not-allowed;
+    }
+
+    .footer {
+      padding: 27px 20px;
+      color: #aebed0;
+      background: #06152e;
+      text-align: center;
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    .footer strong {
+      color: #f2d18a;
+    }
+
+    .footer-sub {
+      color: #8195ad;
+      font-size: 10px;
+    }
+
+    .loading-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      margin-right: 6px;
+      border-radius: 50%;
+      background: #e8b64b;
+      animation: pulse 1s infinite alternate;
+    }
+
+    @keyframes pulse {
+      from { opacity: .3; transform: scale(.8); }
+      to { opacity: 1; transform: scale(1.15); }
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        padding: 25px 0 36px;
+      }
+
+      .registration-card {
+        grid-template-columns: 1fr;
+        padding: 21px;
+      }
+
+      .registration-side {
+        min-height: 145px;
+      }
+
+      .stats {
+        gap: 10px;
+      }
+
+      .stat-card {
+        min-height: 90px;
+        padding: 14px 12px;
+        gap: 9px;
+      }
+
+      .stat-icon {
+        width: 38px;
+        height: 38px;
+        flex-basis: 38px;
+        border-radius: 12px;
+        font-size: 17px;
+      }
+
+      .stat-info span {
+        font-size: 10px;
+      }
+
+      .stat-info strong {
+        font-size: 21px;
+      }
+
+      .filters {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .field.search-field {
+        grid-column: 1 / -1;
+      }
+
+      .certificate-list {
+        grid-template-columns: 1fr;
+      }
+
+      .panel {
+        padding: 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav {
+        width: calc(100% - 28px);
+        min-height: 57px;
+      }
+
+      .brand-logo {
+        width: 35px;
+        height: 35px;
+        flex-basis: 35px;
+      }
+
+      .brand small {
+        font-size: 8px;
+        letter-spacing: 1px;
+      }
+
+      .registration-card {
+        gap: 15px;
+        padding: 18px 15px;
+        border-radius: 15px;
+      }
+
+      .registration-content h2 {
+        font-size: 18px;
+      }
+
+      .registration-content p {
+        font-size: 10px;
+      }
+
+      .registration-button {
+        width: 100%;
+        min-height: 42px;
+      }
+
+      .registration-side {
+        min-height: 135px;
+      }
+
+      .brand {
+        font-size: 12px;
+      }
+
+      .nav-link {
+        padding: 8px 11px;
+        font-size: 11px;
+      }
+
+      .hero {
+        width: calc(100% - 28px);
+        padding: 22px 0 34px;
+      }
+
+      .hero-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+      }
+
+      .hero p {
+        font-size: 12px;
+      }
+
+      .main {
+        width: calc(100% - 24px);
+        margin-top: -23px;
+      }
+
+      .stats {
+        gap: 7px;
+      }
+
+      .stat-card {
+        display: block;
+        min-height: 105px;
+        padding: 12px 9px;
+        text-align: center;
+      }
+
+      .stat-icon {
+        margin: 0 auto 7px;
+      }
+
+      .stat-info strong {
+        font-size: 19px;
+      }
+
+      .stat-info span {
+        font-size: 9px;
+      }
+
+      .panel {
+        padding: 16px 13px;
+        border-radius: 16px;
+      }
+
+      .section-heading {
+        align-items: center;
+      }
+
+      .section-heading h2 {
+        font-size: 17px;
+      }
+
+      .section-heading p {
+        font-size: 11px;
+      }
+
+      .refresh-btn {
+        min-height: 36px;
+        padding: 0 10px;
+        font-size: 10px;
+      }
+
+      .filters {
+        gap: 9px;
+      }
+
+      .field input,
+      .field select {
+        height: 44px;
+        font-size: 12px;
+      }
+
+      .result-bar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+        font-size: 11px;
+      }
+
+      .result-note {
+        text-align: left;
+      }
+
+      .certificate-card {
+        padding: 17px;
+      }
+
+      .person-name {
+        font-size: 15px;
+      }
+
+      .card-actions {
+        gap: 7px;
+      }
+
+      .action-btn {
+        font-size: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="topbar">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img
+          class="brand-logo"
+          src="assets/logos/porseni-pelajar.png"
+          alt="Logo PORSENI Pelajar"
+        >
+        <span>
+          PORSENI 2026
+          <small>KABUPATEN MELAWI</small>
+        </span>
+      </a>
+
+      <a class="nav-link" href="index.html">← Kembali ke Beranda</a>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-label">✦ Layanan Sertifikat Digital</div>
+      <h1>Arsip <span>Sertifikat</span></h1>
+      <p class="hero-intro">
+        Belum mengisi data untuk penerbitan sertifikat? Silakan lakukan pendaftaran
+        melalui formulir resmi yang tersedia pada halaman ini.
+      </p>
+      <p>
+        Setelah mendaftar, temukan dan unduh sertifikat keikutsertaan PORSENI Pelajar
+        SD/SMP Kabupaten Melawi Tahun 2026 melalui layanan pencarian sertifikat digital.
+      </p>
+      <div class="hero-line"></div>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="registration-card" aria-labelledby="registrationTitle">
+      <div class="registration-content">
+        <div class="registration-label">✦ PENDAFTARAN SERTIFIKAT DIGITAL</div>
+        <h2 id="registrationTitle">Daftarkan Data untuk Penerbitan Sertifikat</h2>
+
+        <p>
+          Partisipasi dan kontribusi dalam menyukseskan PORSENI Pelajar SD/SMP
+          Kabupaten Melawi Tahun 2026 merupakan bagian dari pengalaman dan dedikasi
+          yang patut diapresiasi. Bagi peserta, panitia, maupun pihak terkait yang
+          membutuhkan sertifikat, silakan mengisi formulir pendaftaran melalui tautan resmi.
+        </p>
+
+        <p>
+          Isikan data dengan benar dan lengkap, terutama nama lengkap, alamat email aktif,
+          nomor WhatsApp, serta peran dan kategori keikutsertaan. Data yang dikirimkan
+          akan menjadi dasar dalam proses verifikasi dan penerbitan sertifikat digital.
+        </p>
+
+        <div class="registration-note">
+          <strong>Perhatian:</strong>
+          <span>Periksa kembali seluruh informasi sebelum mengirimkan formulir agar penulisan nama dan data sertifikat sesuai.</span>
+        </div>
+
+        <a
+          href="https://forms.gle/v2GP3SJwSwZ9JBG86"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="registration-button"
+        >
+          ✎ Isi Formulir Pendaftaran <span>↗</span>
+        </a>
+      </div>
+
+      <div class="registration-side" aria-hidden="true">
+        <div class="registration-icon">▤</div>
+        <strong>SERTIFIKAT</strong>
+        <span>DIGITAL PORSENI 2026</span>
+        <div class="registration-gold-line"></div>
+        <small>Apresiasi untuk setiap partisipasi dan kontribusi</small>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Statistik sertifikat">
+      <div class="stat-card">
+        <div class="stat-icon blue">▤</div>
+        <div class="stat-info">
+          <span>Total Sertifikat</span>
+          <strong id="statTotal">—</strong>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon gold">♙</div>
+        <div class="stat-info">
+          <span>Total Penerima</span>
+          <strong id="statPenerima">—</strong>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon green">✓</div>
+        <div class="stat-info">
+          <span>Status Layanan</span>
+          <strong id="statStatus" style="font-size:17px;">Memuat...</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <h2>Daftar Sertifikat</h2>
+          <p>Cari nama penerima untuk menemukan sertifikat yang tersedia.</p>
+        </div>
+
+        <button class="refresh-btn" id="refreshBtn" type="button" onclick="muatSertifikat()">
+          ↻ Perbarui
+        </button>
+      </div>
+
+      <div class="filters">
+        <div class="field search-field">
+          <label for="searchInput">Cari Nama Penerima</label>
+          <span class="search-icon">⌕</span>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Ketik nama penerima sertifikat..."
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="field">
+          <label for="roleFilter">Filter Peran</label>
+          <select id="roleFilter">
+            <option value="">Semua Peran</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="categoryFilter">Filter Kategori</label>
+          <select id="categoryFilter">
+            <option value="">Semua Kategori</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="result-bar">
+        <div id="resultCount">Memuat data sertifikat...</div>
+        <div class="result-note" id="lastUpdated">Menghubungkan ke database...</div>
+      </div>
+
+      <div class="certificate-list" id="certificateList">
+        <div class="state-box">
+          <div class="state-icon"><span class="loading-dot"></span>▤</div>
+          <h3>Memuat Data Sertifikat</h3>
+          <p>Mohon tunggu, sistem sedang mengambil data sertifikat.</p>
+        </div>
+      </div>
+
+      <div class="pagination" id="pagination"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <strong>PORSENI PELAJAR SD/SMP KABUPATEN MELAWI 2026</strong>
+    <div class="footer-sub">
+      Pekan Olahraga, Seni, dan Pembelajaran
+      <br>
+      Layanan Sertifikat Digital
+    </div>
+  </footer>
+
+  <script>
+    /* =====================================================
+       KONFIGURASI ENDPOINT GOOGLE APPS SCRIPT
+       ===================================================== */
+
+    const API_URL =
+      "https://script.google.com/macros/s/AKfycbw2Vp1HH3mKF-f43Hhy-LB4P71kHamzWoC6Jy5fzZJAbL0rmV8iF7Jg1B8m74DIx086Zg/exec";
+
+    const DATA_PER_HALAMAN = 20;
+
+    let semuaSertifikat = [];
+    let dataTersaring = [];
+    let halamanAktif = 1;
+    let sedangMemuat = false;
+
+    const elemen = {
+      search: document.getElementById("searchInput"),
+      role: document.getElementById("roleFilter"),
+      category: document.getElementById("categoryFilter"),
+      list: document.getElementById("certificateList"),
+      pagination: document.getElementById("pagination"),
+      resultCount: document.getElementById("resultCount"),
+      lastUpdated: document.getElementById("lastUpdated"),
+      statTotal: document.getElementById("statTotal"),
+      statPenerima: document.getElementById("statPenerima"),
+      statStatus: document.getElementById("statStatus"),
+      refresh: document.getElementById("refreshBtn")
+    };
+
+    /* =====================================================
+       AMBIL DATA DARI GOOGLE APPS SCRIPT (JSONP)
+       ===================================================== */
+
+    function muatSertifikat() {
+      if (sedangMemuat) return;
+
+      sedangMemuat = true;
+      elemen.refresh.disabled = true;
+      elemen.refresh.textContent = "Memuat...";
+      elemen.statStatus.textContent = "Memuat...";
+      elemen.lastUpdated.textContent = "Mengambil data terbaru...";
+
+      tampilkanStatus(
+        "Memuat Data Sertifikat",
+        "Sistem sedang menghubungkan halaman dengan database sertifikat.",
+        "⟳"
+      );
+
+      const callbackName = "callbackSertifikat_" + Date.now();
+
+      const script = document.createElement("script");
+      const timeout = setTimeout(() => {
+        selesaiMemuat();
+        delete window[callbackName];
+        script.remove();
+
+        tampilkanStatus(
+          "Koneksi Terputus",
+          "Data belum berhasil dimuat. Periksa koneksi internet, kemudian tekan tombol Perbarui.",
+          "!"
+        );
+
+        elemen.statStatus.textContent = "Gangguan";
+        elemen.lastUpdated.textContent = "Gagal memperbarui data.";
+      }, 20000);
+
+      function selesaiMemuat() {
+        clearTimeout(timeout);
+        sedangMemuat = false;
+        elemen.refresh.disabled = false;
+        elemen.refresh.textContent = "↻ Perbarui";
+      }
+
+      window[callbackName] = function(hasil) {
+        selesaiMemuat();
+        delete window[callbackName];
+        script.remove();
+
+        if (!hasil || hasil.status !== "success") {
+          tampilkanStatus(
+            "Data Tidak Dapat Dibaca",
+            hasil && hasil.pesan
+              ? hasil.pesan
+              : "Terjadi kesalahan saat membaca database sertifikat.",
+            "!"
+          );
+
+          elemen.statStatus.textContent = "Gangguan";
+          return;
+        }
+
+        semuaSertifikat = Array.isArray(hasil.sertifikat)
+          ? hasil.sertifikat
+          : [];
+
+        perbaruiStatistik();
+        buatPilihanFilter();
+        terapkanFilter();
+
+        elemen.statStatus.textContent = "Aktif";
+        elemen.lastUpdated.textContent =
+          "Diperbarui: " + formatTanggalPembaruan(hasil.diperbaruiPada);
+      };
+
+      script.onerror = function() {
+        selesaiMemuat();
+        delete window[callbackName];
+        script.remove();
+
+        tampilkanStatus(
+          "Koneksi Gagal",
+          "Browser tidak dapat mengakses layanan data sertifikat. Silakan coba kembali.",
+          "!"
+        );
+
+        elemen.statStatus.textContent = "Gangguan";
+        elemen.lastUpdated.textContent = "Gagal terhubung.";
+      };
+
+      script.src =
+        API_URL +
+        "?halaman=data-sertifikat&callback=" +
+        encodeURIComponent(callbackName) +
+        "&_=" + Date.now();
+
+      document.body.appendChild(script);
+    }
+
+    /* =====================================================
+       STATISTIK
+       ===================================================== */
+
+    function perbaruiStatistik() {
+      const total = semuaSertifikat.length;
+
+      const penerima = new Set(
+        semuaSertifikat.map(item =>
+          normalisasi(item.nama)
+        ).filter(Boolean)
+      ).size;
+
+      elemen.statTotal.textContent = total.toLocaleString("id-ID");
+      elemen.statPenerima.textContent = penerima.toLocaleString("id-ID");
+    }
+
+    /* =====================================================
+       FILTER DINAMIS
+       ===================================================== */
+
+    function buatPilihanFilter() {
+      const peran = [...new Set(
+        semuaSertifikat
+          .map(item => (item.peran || "").trim())
+          .filter(Boolean)
+      )].sort((a, b) => a.localeCompare(b, "id"));
+
+      const kategori = [...new Set(
+        semuaSertifikat
+          .map(item => (item.kategori || "").trim())
+          .filter(item => item && item !== "-")
+      )].sort((a, b) => a.localeCompare(b, "id"));
+
+      isiSelect(elemen.role, "Semua Peran", peran);
+      isiSelect(elemen.category, "Semua Kategori", kategori);
+    }
+
+    function isiSelect(select, labelAwal, daftar) {
+      const nilaiLama = select.value;
+
+      select.replaceChildren();
+
+      const opsiAwal = document.createElement("option");
+      opsiAwal.value = "";
+      opsiAwal.textContent = labelAwal;
+      select.appendChild(opsiAwal);
+
+      daftar.forEach(nilai => {
+        const opsi = document.createElement("option");
+        opsi.value = nilai;
+        opsi.textContent = nilai;
+        select.appendChild(opsi);
+      });
+
+      if (daftar.includes(nilaiLama)) {
+        select.value = nilaiLama;
+      }
+    }
+
+    function terapkanFilter() {
+      const kataKunci = normalisasi(elemen.search.value);
+      const peranDipilih = elemen.role.value;
+      const kategoriDipilih = elemen.category.value;
+
+      dataTersaring = semuaSertifikat.filter(item => {
+        const nama = normalisasi(item.nama);
+        const peran = (item.peran || "").trim();
+        const kategori = (item.kategori || "").trim();
+
+        const cocokNama = !kataKunci || nama.includes(kataKunci);
+        const cocokPeran = !peranDipilih || peran === peranDipilih;
+        const cocokKategori =
+          !kategoriDipilih || kategori === kategoriDipilih;
+
+        return cocokNama && cocokPeran && cocokKategori;
+      });
+
+      halamanAktif = 1;
+      tampilkanHalaman();
+    }
+
+    /* =====================================================
+       TAMPILKAN DAFTAR DAN PAGINATION
+       ===================================================== */
+
+    function tampilkanHalaman() {
+      const total = dataTersaring.length;
+      const totalHalaman = Math.ceil(total / DATA_PER_HALAMAN);
+
+      if (halamanAktif > totalHalaman) {
+        halamanAktif = Math.max(1, totalHalaman);
+      }
+
+      const awal = (halamanAktif - 1) * DATA_PER_HALAMAN;
+      const akhir = Math.min(awal + DATA_PER_HALAMAN, total);
+
+      elemen.resultCount.innerHTML = "";
+
+      const teksHasil = document.createElement("span");
+      teksHasil.textContent = total
+        ? `Menampilkan ${awal + 1}–${akhir} dari ${total} data`
+        : "Tidak ada data yang cocok";
+
+      elemen.resultCount.appendChild(teksHasil);
+
+      elemen.list.replaceChildren();
+
+      if (total === 0) {
+        tampilkanStatus(
+          "Sertifikat Tidak Ditemukan",
+          "Coba periksa kembali nama penerima atau ubah filter pencarian.",
+          "⌕"
+        );
+        elemen.pagination.replaceChildren();
+        return;
+      }
+
+      const dataHalaman = dataTersaring.slice(awal, akhir);
+
+      dataHalaman.forEach((item, index) => {
+        elemen.list.appendChild(
+          buatKartuSertifikat(item, awal + index + 1)
+        );
+      });
+
+      buatPagination(totalHalaman);
+    }
+
+    function buatKartuSertifikat(item, nomor) {
+      const kartu = document.createElement("article");
+      kartu.className = "certificate-card";
+
+      const bagianAtas = document.createElement("div");
+      bagianAtas.className = "card-top";
+
+      const tag = document.createElement("span");
+      tag.className = "certificate-tag";
+      tag.textContent = "✦ SERTIFIKAT DIGITAL";
+
+      const nomorData = document.createElement("span");
+      nomorData.className = "certificate-number";
+      nomorData.textContent = "NO. " + String(nomor).padStart(3, "0");
+
+      bagianAtas.append(tag, nomorData);
+
+      const nama = document.createElement("h3");
+      nama.className = "person-name";
+      nama.textContent = item.nama || "Nama tidak tersedia";
+
+      const peran = document.createElement("p");
+      peran.className = "person-role";
+      peran.textContent = "Peran: " + (item.peran || "Tidak dicantumkan");
+
+      const metadata = document.createElement("div");
+      metadata.className = "card-meta";
+
+      metadata.appendChild(
+        buatMeta("Kategori", item.kategori || "-")
+      );
+
+      metadata.appendChild(
+        buatMeta("Tanggal Pendaftaran", formatTanggal(item.timestamp))
+      );
+
+      const aksi = document.createElement("div");
+      aksi.className = "card-actions";
+
+      const tombolLihat = document.createElement("a");
+      tombolLihat.className = "action-btn action-view";
+      tombolLihat.href = item.lihatUrl || "#";
+      tombolLihat.target = "_blank";
+      tombolLihat.rel = "noopener noreferrer";
+      tombolLihat.textContent = "↗ Lihat Sertifikat";
+
+      const tombolUnduh = document.createElement("a");
+      tombolUnduh.className = "action-btn action-download";
+      tombolUnduh.href = item.unduhUrl || "#";
+      tombolUnduh.target = "_blank";
+      tombolUnduh.rel = "noopener noreferrer";
+      tombolUnduh.textContent = "↓ Unduh PDF";
+
+      if (!item.lihatUrl) {
+        tombolLihat.removeAttribute("href");
+        tombolLihat.style.opacity = ".5";
+        tombolLihat.style.pointerEvents = "none";
+      }
+
+      if (!item.unduhUrl) {
+        tombolUnduh.removeAttribute("href");
+        tombolUnduh.style.opacity = ".5";
+        tombolUnduh.style.pointerEvents = "none";
+      }
+
+      aksi.append(tombolLihat, tombolUnduh);
+      kartu.append(bagianAtas, nama, peran, metadata, aksi);
+
+      return kartu;
+    }
+
+    function buatMeta(label, nilai) {
+      const wadah = document.createElement("div");
+      wadah.className = "meta-item";
+
+      const judul = document.createElement("span");
+      judul.textContent = label;
+
+      const isi = document.createElement("strong");
+      isi.textContent = nilai;
+
+      wadah.append(judul, isi);
+      return wadah;
+    }
+
+    function buatPagination(totalHalaman) {
+      elemen.pagination.replaceChildren();
+
+      if (totalHalaman <= 1) return;
+
+      const tombolSebelumnya = buatTombolHalaman("‹", halamanAktif - 1);
+      tombolSebelumnya.disabled = halamanAktif === 1;
+      tombolSebelumnya.setAttribute("aria-label", "Halaman sebelumnya");
+      elemen.pagination.appendChild(tombolSebelumnya);
+
+      let daftarHalaman = [];
+
+      if (totalHalaman <= 5) {
+        daftarHalaman = Array.from(
+          { length: totalHalaman },
+          (_, i) => i + 1
+        );
+      } else {
+        daftarHalaman = [
+          1,
+          Math.max(2, halamanAktif - 1),
+          halamanAktif,
+          Math.min(totalHalaman - 1, halamanAktif + 1),
+          totalHalaman
+        ];
+
+        daftarHalaman = [...new Set(daftarHalaman)].sort((a, b) => a - b);
+      }
+
+      let sebelumnya = 0;
+
+      daftarHalaman.forEach(halaman => {
+        if (sebelumnya && halaman - sebelumnya > 1) {
+          const titik = document.createElement("span");
+          titik.textContent = "…";
+          titik.style.color = "#94a3b8";
+          titik.style.padding = "0 3px";
+          elemen.pagination.appendChild(titik);
+        }
+
+        const tombol = buatTombolHalaman(halaman, halaman);
+        if (halaman === halamanAktif) {
+          tombol.classList.add("active");
+          tombol.setAttribute("aria-current", "page");
+        }
+
+        elemen.pagination.appendChild(tombol);
+        sebelumnya = halaman;
+      });
+
+      const tombolBerikutnya = buatTombolHalaman("›", halamanAktif + 1);
+      tombolBerikutnya.disabled = halamanAktif === totalHalaman;
+      tombolBerikutnya.setAttribute("aria-label", "Halaman berikutnya");
+      elemen.pagination.appendChild(tombolBerikutnya);
+    }
+
+    function buatTombolHalaman(label, tujuan) {
+      const tombol = document.createElement("button");
+      tombol.type = "button";
+      tombol.className = "page-btn";
+      tombol.textContent = label;
+
+      tombol.addEventListener("click", () => {
+        halamanAktif = tujuan;
+        tampilkanHalaman();
+
+        document.querySelector(".panel").scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+      });
+
+      return tombol;
+    }
+
+    /* =====================================================
+       STATUS DAN FORMAT TANGGAL
+       ===================================================== */
+
+    function tampilkanStatus(judul, pesan, ikon) {
+      elemen.list.replaceChildren();
+
+      const kotak = document.createElement("div");
+      kotak.className = "state-box";
+
+      const ikonEl = document.createElement("div");
+      ikonEl.className = "state-icon";
+      ikonEl.textContent = ikon;
+
+      const judulEl = document.createElement("h3");
+      judulEl.textContent = judul;
+
+      const pesanEl = document.createElement("p");
+      pesanEl.textContent = pesan;
+
+      kotak.append(ikonEl, judulEl, pesanEl);
+      elemen.list.appendChild(kotak);
+    }
+
+    function normalisasi(teks) {
+      return String(teks || "")
+        .toLocaleLowerCase("id-ID")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .trim();
+    }
+
+    function formatTanggal(nilai) {
+      if (!nilai) return "-";
+
+      const cocok = String(nilai).match(
+        /^(\d{1,2})\/(\d{1,2})\/(\d{4})(?:\s+(\d{1,2}):(\d{2})(?::(\d{2}))?)?$/
+      );
+
+      if (cocok) {
+        const tanggal = new Date(
+          Number(cocok[3]),
+          Number(cocok[1]) - 1,
+          Number(cocok[2]),
+          Number(cocok[4] || 0),
+          Number(cocok[5] || 0),
+          Number(cocok[6] || 0)
+        );
+
+        return new Intl.DateTimeFormat("id-ID", {
+          day: "2-digit",
+          month: "short",
+          year: "numeric"
+        }).format(tanggal);
+      }
+
+      const tanggal = new Date(nilai);
+
+      if (Number.isNaN(tanggal.getTime())) return nilai;
+
+      return new Intl.DateTimeFormat("id-ID", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric"
+      }).format(tanggal);
+    }
+
+    function formatTanggalPembaruan(nilai) {
+      if (!nilai) return "-";
+
+      const tanggal = new Date(nilai);
+
+      if (Number.isNaN(tanggal.getTime())) return "-";
+
+      return new Intl.DateTimeFormat("id-ID", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        timeZone: "Asia/Jakarta"
+      }).format(tanggal) + " WIB";
+    }
+
+    /* =====================================================
+       EVENT FILTER
+       ===================================================== */
+
+    elemen.search.addEventListener("input", terapkanFilter);
+    elemen.role.addEventListener("change", terapkanFilter);
+    elemen.category.addEventListener("change", terapkanFilter);
+
+    /* =====================================================
+       JALANKAN SAAT HALAMAN DIBUKA
+       ===================================================== */
+
+    document.addEventListener("DOMContentLoaded", muatSertifikat);
+  </script>
+
+</body>
+</html>

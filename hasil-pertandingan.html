@@ -867,6 +867,46 @@ body.modal-open {
 .winner{min-height:58px}
 @media(max-width:560px){.meta-chip{font-size:9px}.winner{min-height:0}}
 
+/* INFORMASI DATA HASIL PERTANDINGAN */
+.notice-pending {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px 19px;
+  margin: 0 0 20px;
+  background: linear-gradient(110deg, #f0f7ff, #ffffff);
+  border: 1px solid #d7e7f7;
+  border-left: 4px solid #2876b8;
+  border-radius: 12px;
+  color: #29445f;
+}
+
+.notice-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  color: #1769aa;
+  background: #dceeff;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.notice-pending strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #153c63;
+  font-size: 13px;
+}
+
+.notice-pending p {
+  margin: 0;
+  color: #5b7087;
+  font-size: 12px;
+  line-height: 1.7;
+}
 </style>
 </head>
 <body>
@@ -1088,10 +1128,20 @@ function render(){
       </div></div>
       <span class="pill">${cards.length} kartu · SD ${levelCounts.SD} · SMP ${levelCounts.SMP}</span>
     </div>
-    ${!versionReady ? `<div class="status" style="display:block;border-color:#f1d49a;background:#fff9e9;color:#805600">
-      <strong>Backend belum menggunakan struktur data kategori terbaru.</strong><br>
-      Kartu sudah mengikuti pembagian Juknis, tetapi data medali belum dapat dipasangkan dengan aman. Perbarui <code>HasilPertandingan.gs</code> dan formulir admin agar menyimpan jenjang serta kategori Putra/Putri/Pa-Pi. Klasemen di bawah sengaja belum ditampilkan untuk menghindari akumulasi data lama yang keliru.
-    </div>` : ""}
+    ${!versionReady ? `
+      <div class="notice-pending">
+        <div class="notice-icon">ℹ</div>
+        <div>
+          <strong>Informasi Perolehan Medali</strong>
+          <p>
+            Data perolehan medali untuk setiap jenjang dan kategori
+            pertandingan sedang dalam proses pengumpulan dan verifikasi
+            oleh panitia. Hasil resmi akan ditampilkan setelah seluruh
+            data dinyatakan lengkap dan tervalidasi.
+          </p>
+        </div>
+      </div>
+    ` : ""}
     <div class="grid">${cardsHtml}</div>
     <div class="section-title" style="margin-top:30px">
       <h2>🏆 Klasemen Kecamatan</h2>
